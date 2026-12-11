@@ -118,6 +118,14 @@
   },
   "extra": [
     {
+      "id": "spiele",
+      "title": "Spiele zum Deutschlernen",
+      "url": "https://villadsclaes.dk/spiele/",
+      "tagline": "14 spil til tysk: ord og billeder, lytte, artikler, flertal, sætninger, tal og farver.",
+      "language": "JavaScript",
+      "accent": "#f59e0b"
+    },
+    {
       "id": "techtree",
       "title": "TechTree",
       "url": "https://techtree.villadsclaes.dk",
